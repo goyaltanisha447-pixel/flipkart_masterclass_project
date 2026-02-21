@@ -1,0 +1,4 @@
+
+# 1. INSTALL NECESSARY LIBRARIES
+
+sentence-transformers xgboost wordcloud -q
